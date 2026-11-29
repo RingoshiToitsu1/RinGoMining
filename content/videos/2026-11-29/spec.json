@@ -1,0 +1,51 @@
+{
+ "01-december-plan": [
+  {"photo": null, "text": "My plan for the *last month* of 2026", "size": 100},
+  {"photo": null, "text": "Sell?", "sub": "No."},
+  {"photo": null, "text": "Reinvest *every reward*", "sub": "More terahash, more bitcoin"},
+  {"photo": null, "text": "Start 2027 with a *bigger miner*"},
+  {"end": true}
+ ],
+ "02-my-2026-in-numbers": [
+  {"photo": null, "text": "My *2026* in numbers", "size": 120},
+  {"photo": "../../content/videos/2026-11-29/src/dashboard-nov.png", "text": "Over *$30,000* mined this year", "text_y": 300},
+  {"photo": null, "text": "*7,000 TH* now", "sub": "Reinvested almost every reward"},
+  {"photo": null, "text": "Zero machines *in my house*"},
+  {"end": true}
+ ],
+ "03-christmas-dinner-question": [
+  {"photo": null, "text": "Christmas dinner: *\"Isn't bitcoin dead?\"*", "size": 96},
+  {"photo": null, "text": "Me: *pulls out my phone*"},
+  {"photo": "../../content/videos/2026-11-29/src/dashboard-nov.png", "text": "Paid *every single day*", "text_y": 300},
+  {"photo": null, "text": "Bitcoin's been called dead *hundreds of times*"},
+  {"end": true}
+ ],
+ "04-new-year-start": [
+  {"photo": null, "text": "New Year's resolution: *own some bitcoin*", "size": 96},
+  {"photo": null, "text": "Or better: *mine it*", "sub": "Rewards every day"},
+  {"photo": null, "text": "Start small. *Think in years.*"},
+  {"photo": null, "text": "Code *RINGO5* before your first buy", "sub": "GoMining adds 5% bonus terahash"},
+  {"end": true}
+ ],
+ "05-three-terms": [
+  {"photo": null, "text": "3 GoMining words in *15 seconds*", "size": 104},
+  {"photo": null, "text": "*TH*", "sub": "Terahash: your mining power"},
+  {"photo": null, "text": "*W/TH*", "sub": "Power used per TH. Lower is better."},
+  {"photo": null, "text": "*Discount*", "sub": "Lock tokens to cut your daily fee"},
+  {"end": true}
+ ],
+ "06-dont-check-price": [
+  {"photo": null, "text": "I stopped checking the *bitcoin price*", "size": 100},
+  {"photo": null, "text": "Up or down?", "sub": "My miners pay out either way"},
+  {"photo": null, "text": "Less stress. *More stacking.*"},
+  {"end": true}
+ ],
+ "07-buy-vs-mine": [
+  {"photo": null, "text": "Buying bitcoin vs *mining it*", "size": 104},
+  {"photo": null, "text": "Buying:", "sub": "You hold it and wait"},
+  {"photo": null, "text": "Mining:", "sub": "New bitcoin lands every day"},
+  {"photo": null, "text": "The catch?", "sub": "Fees, and miners resell at a discount"},
+  {"photo": null, "text": "I do *both*"},
+  {"end": true}
+ ]
+}
